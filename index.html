@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Snake - Egyszerű böngészős játék</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>Snake</h1>
+
+    <div class="panel">
+      <div class="stats">
+        <div>Pont: <span id="score">0</span></div>
+        <div>Legjobb: <span id="best">0</span></div>
+        <div>Sebesség: <span id="speedLabel">7</span></div>
+      </div>
+
+      <div class="controls">
+        <button id="btnStart">Start</button>
+        <button id="btnPause">Szünet</button>
+        <button id="btnRestart">Újrakezdés</button>
+      </div>
+    </div>
+
+    <canvas id="game" width="400" height="400"></canvas>
+
+    <p class="hint">
+      Irányítás: <b>nyilak</b> vagy <b>WASD</b>. Egyél almát, ne menj falnak / magadnak!
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
